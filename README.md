@@ -19,7 +19,7 @@ ChatGPT, Claude, Gemini, Perplexity, Google Workspace, Zoom, Microsoft 365 etc.
   filtro e a mesma análise (o edital e o termo de referência são baixados do portal).
 - **Diários oficiais municipais** ([Querido Diário](https://queridodiario.ok.org.br)):
   busca nos diários das prefeituras avisos de licitação que citem as plataformas da
-  lista principal ou WhatsApp. Aparecem numa seção própria, com o trecho e o link do
+  lista principal. Aparecem numa seção própria, com o trecho e o link do
   diário (sem análise por IA, pois não há edital estruturado).
 - SENAC, SENAI, SESC, SESI e SENAR: os departamentos regionais que fazem pregão
   eletrônico já publicam no PNCP e entram na busca normal.
@@ -65,8 +65,9 @@ recuperado no dia seguinte.
 ## Análise de cada edital (IA)
 
 Além das plataformas da lista, a busca separa **todo edital de plataforma,
-software, licença, assinatura ou acesso a sistema** e **todo edital de
-automação/robô/IA para WhatsApp**. Para cada um, a análise:
+software, licença, assinatura ou acesso a sistema**. Editais de WhatsApp /
+WhatsApp Business (plataforma, automação, robôs) ficam de fora, pois a empresa não
+fornece essa plataforma. Para cada edital, a análise:
 
 1. lê o edital/termo de referência no PNCP;
 2. identifica o produto pedido e o fabricante;
@@ -115,7 +116,7 @@ diferenciar maiúsculas/minúsculas, acentos ou pontuação):
 | [`config/termos_contexto.txt`](config/termos_contexto.txt) | Palavras de licenciamento ("licença", "assinatura", "subscrição"…): uma delas precisa aparecer junto |
 | [`config/termos_exclusao.txt`](config/termos_exclusao.txt) | Descarta falsos positivos (ex.: "lente zoom", cursos e eventos sobre IA) |
 | [`config/termos_exclusao_media.txt`](config/termos_exclusao_media.txt) | Descarta da prioridade média sistemas de gestão, desenvolvimento e customização |
-| [`config/termos_whatsapp.txt`](config/termos_whatsapp.txt) | "WhatsApp" + um destes termos (automação, robô, chatbot, IA…) → **seção WhatsApp** |
+| — | Editais centrados em WhatsApp / WhatsApp Business são descartados (exceto se citarem uma plataforma da lista principal) |
 | [`config/termos_candidatos.txt`](config/termos_candidatos.txt) | Software/plataforma/licença em geral → enviado à **análise por IA** |
 
 O relatório traz só editais **com prazo de proposta ainda aberto**. Contratações

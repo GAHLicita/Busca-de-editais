@@ -16,12 +16,11 @@ cartão/fatura), por exemplo:
   Magnific, Freepik, Envato, Flickr, Shutterstock, Figma;
 - produtividade e colaboração: Google Workspace, Microsoft 365 / Office 365,
   Zoom, Notion, Slack, Miro, Dropbox, Trello, Asana, Monday, ClickUp;
-- redes sociais e marketing: MLabs, Hootsuite, RD Station, Mailchimp;
-- automação e robôs de WhatsApp, chatbots e IA para WhatsApp/atendimento,
-  quando a plataforma é vendida por assinatura (ex.: WhatsApp Business API via
-  plataformas SaaS de atendimento).
+- redes sociais e marketing: MLabs, Hootsuite, RD Station, Mailchimp.
 
 NÃO PODE FORNECER (ou só com parceria/credenciamento do fabricante):
+- WhatsApp, WhatsApp Business / API oficial do WhatsApp, plataformas de
+  atendimento, automação, robôs ou chatbots para WhatsApp;
 - produtos cujo fabricante só vende por revenda/parceiro autorizado, por
   exemplo Autodesk (AutoCAD, Revit), Esri (ArcGIS), SAP, Oracle, VMware,
   Fortinet, soluções de backup/antivírus corporativas;

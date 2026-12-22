@@ -128,9 +128,9 @@ class Filtro:
         if achados and self._tem(self.contexto_marcas, texto):
             return "ALTA", achados
         if RE_WHATSAPP.search(texto):
-            achados = [t for t, p in self.whatsapp_contexto if p.search(texto)]
-            if achados:
-                return "WHATSAPP", ["whatsapp"] + achados
+            # A empresa não fornece WhatsApp/WhatsApp Business: editais centrados
+            # nele ficam de fora (os de plataformas da lista principal já saíram acima).
+            return None, []
         if self.incluir_media and not self._tem(self.exclusao_media, texto):
             achados = [t for t, p in self.gerais if p.search(texto)]
             if achados and self._tem(self.contexto, texto):
@@ -950,7 +950,7 @@ def main() -> int:
     avisos: list[dict] = []
     if not args.abertos:
         itens_qd, erro = fontes.buscar_querido_diario(
-            ler_termos("termos_principais.txt") + ["whatsapp"],
+            ler_termos("termos_principais.txt"),
             inicio.strftime("%Y-%m-%d"), hoje.strftime("%Y-%m-%d"))
         if erro:
             falhas_fontes.append(erro)
